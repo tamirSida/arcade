@@ -1,0 +1,23 @@
+# Build output
+.build/
+build/
+*.xcodeproj/
+.swiftpm/
+DerivedData/
+*.zip
+
+# macOS / editor noise
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Secrets (never commit)
+.env
+.env.*
+*.pem
+*.p12
+*.key
+*.mobileprovision
+credentials*.json
+.claude/settings.local.json
